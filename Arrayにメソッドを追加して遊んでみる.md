@@ -1,6 +1,8 @@
 # Array#secondを実装してみる
 array.cのrb_ary_firstの実装を参考に書いてみる。
 
+https://github.com/ore-public/ruby/commit/07edb808c9f0b141046b5ef1afc80c86eb6d7473
+
 # rbenv管理になるようにインストールする
 ```sh
 % autoconf
