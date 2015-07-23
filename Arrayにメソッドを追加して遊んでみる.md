@@ -85,3 +85,5 @@ ary_take_first_or_last(int argc, const VALUE *argv, VALUE ary, enum ary_take_pos
     return ary_make_partial(ary, rb_cArray, offset, n);
 }
 ```
+
+rb_scan_argsって関数が名前的に怪しい気がする。
