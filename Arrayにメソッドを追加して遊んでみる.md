@@ -87,5 +87,7 @@ ary_take_first_or_last(int argc, const VALUE *argv, VALUE ary, enum ary_take_pos
 ```
 
 rb_scan_argsって関数が名前的に怪しい気がする。
+
 http://docs.ruby-lang.org/ja/2.2.0/function/rb_scan_args.html
+
 このドキュメント見た感じ、やっぱりこれが該当っぽい。Array#secondの実装に入れてみる。
